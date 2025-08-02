@@ -1,0 +1,19 @@
+{
+  "name": "mini-compilador",
+  "version": "1.0.0",
+  "description": "Mini compilador con analizador léxico, sintáctico, semántico, tabla de símbolos y generador de código intermedio",
+  "main": "src/compiler.js",
+  "scripts": {
+    "start": "node src/compiler.js",
+    "test": "node test/test.js",
+    "example1": "node src/compiler.js test/examples/ejemplo1.txt",
+    "example2": "node src/compiler.js test/examples/ejemplo2.txt",
+    "example3": "node src/compiler.js test/examples/ejemplo3.txt"
+  },
+  "keywords": ["compilador", "javascript", "analizador", "parser"],
+  "author": "Estudiante UTESA",
+  "license": "MIT",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}

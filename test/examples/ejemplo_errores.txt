@@ -1,0 +1,12 @@
+// Ejemplo 4 - Programa con errores para probar analisis semantico
+var x;
+var y;
+
+x = 10;
+// z = 20; // Error: z no declarada
+
+// var x; // Error: doble declaracion
+
+if (x == 5) {
+    y = x + 1;
+}

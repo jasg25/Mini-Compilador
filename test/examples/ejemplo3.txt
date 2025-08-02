@@ -1,0 +1,17 @@
+// Ejemplo 3 - Bucle while para sumar numeros
+var i;
+var suma;
+var limite;
+
+i = 0;
+suma = 0;
+limite = 10;
+
+while (i < limite) {
+    suma = suma + i;
+    i = i + 1;
+}
+
+if (suma > 40) {
+    suma = suma / 2;
+}

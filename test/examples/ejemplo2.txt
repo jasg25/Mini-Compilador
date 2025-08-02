@@ -1,0 +1,15 @@
+// Ejemplo 2 - Funcion para calcular factorial
+function factorial(n) {
+    var resultado;
+    if (n <= 1) {
+        resultado = 1;
+    } else {
+        resultado = n * factorial(n - 1);
+    }
+    return resultado;
+}
+
+var numero;
+var fact;
+numero = 5;
+fact = factorial(numero);

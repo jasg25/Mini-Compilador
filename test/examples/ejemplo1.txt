@@ -1,0 +1,12 @@
+// Ejemplo 1 - Programa basico con variables y operaciones
+var x;
+var y;
+var resultado;
+
+x = 10;
+y = 20;
+resultado = x + y * 2;
+
+if (resultado > 30) {
+    resultado = resultado - 10;
+}
